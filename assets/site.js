@@ -11,38 +11,38 @@
 window.PIXEL_SITE = {
   appStoreURL: 'https://apps.apple.com/app/id6773107337',
   server: {
-    version: '1.1',
+    version: '1.2',
     // Docker image name shown in the compose examples on server.html.
-    // 1.1 published 2026-11-14 on GitHub Container Registry (linux/amd64 +
+    // 1.2 published 2026-12-07 on GitHub Container Registry (linux/amd64 +
     // linux/arm64, also tagged :latest). Empty: the page shows the
     // «not published yet» note instead.
-    dockerImage: 'ghcr.io/heldaio/pixel-server:1.1',
+    dockerImage: 'ghcr.io/heldaio/pixel-server:1.2',
     // Every file lives flat in downloads/ next to server.html, served at
     // https://github.com/heldaio/pixel-iptv-legal/releases/download/server-<version>/<file>. A button stays «Em breve» /
     // "Coming soon" while its url is empty. size is what people read
     // (MiB, rounded); sha256 is of the published file itself.
     downloads: {
-      // Mac (Apple silicon, macOS 14+), menu-bar app. 1.1 built 2026-11-14 by
+      // Mac (Apple silicon, macOS 14+), menu-bar app. 1.2 built 2026-12-07 by
       // PixelServer/Mac/make-dmg.sh: Developer ID, notarized and stapled
-      // (5 861 087 bytes). Updates: downloads/appcast.xml (Sparkle, signed
+      // (5 895 851 bytes). Updates: downloads/appcast.xml (Sparkle, signed
       // with the EdDSA key in the developer's keychain; generate_appcast).
-      macos:        { url: 'https://github.com/heldaio/pixel-iptv-legal/releases/download/server-1.1/PixelServer-1.1.dmg', size: '6 MB', sha256: '3188f2649067c69a39dbf248128f1d632c5d5d7322c47303a64c0851bbdba26b', file: 'PixelServer-1.1.dmg' },
-      // Windows 10 (1903+) / 11 installers, built 2026-11-14 by
+      macos:        { url: 'https://github.com/heldaio/pixel-iptv-legal/releases/download/server-1.2/PixelServer-1.2.dmg', size: '6 MB', sha256: '4a20ea3b39b51eb7fe9cca2fcb45f072e6b578141866aa942b8c60b728aa608b', file: 'PixelServer-1.2.dmg' },
+      // Windows 10 (1903+) / 11 installers, built 2026-12-07 by
       // PixelServer/Windows/build.ps1 (Inno Setup; not Authenticode-signed yet).
-      // x64 23 672 731 bytes, arm64 22 725 593 bytes.
-      windowsX64:   { url: 'https://github.com/heldaio/pixel-iptv-legal/releases/download/server-1.1/PixelServer-1.1-windows-x64.exe', size: '23 MB',
-                      sha256: 'b3a5d0a1e366a0847ba653f4d2af865e030b3bbaeebf832c2364ea4c3d52616d', file: 'PixelServer-1.1-windows-x64.exe' },
-      windowsArm64: { url: 'https://github.com/heldaio/pixel-iptv-legal/releases/download/server-1.1/PixelServer-1.1-windows-arm64.exe', size: '22 MB',
-                      sha256: '43cc63d1f38ef18eb1358850c47638b31895a18a8ddb52888336b6f61efbe51c', file: 'PixelServer-1.1-windows-arm64.exe' },
-      // Linux (systemd), built 2026-11-14 by
+      // x64 23 676 876 bytes, arm64 22 720 431 bytes.
+      windowsX64:   { url: 'https://github.com/heldaio/pixel-iptv-legal/releases/download/server-1.2/PixelServer-1.2-windows-x64.exe', size: '23 MB',
+                      sha256: '2296da46ef378ca3be38065916d038a1be892b0f486c2dbad8bc9ce41fdfe368', file: 'PixelServer-1.2-windows-x64.exe' },
+      windowsArm64: { url: 'https://github.com/heldaio/pixel-iptv-legal/releases/download/server-1.2/PixelServer-1.2-windows-arm64.exe', size: '22 MB',
+                      sha256: '02ce5bef8cd71f0c1780d525e104f088455b0371a955f61749f4c43166d8a4a2', file: 'PixelServer-1.2-windows-arm64.exe' },
+      // Linux (systemd), built 2026-12-07 by
       // PIXEL_PUBLISH_URL=<the release folder> PixelServer/Docker/make-tarball.sh
-      // amd64 29 080 543 bytes, arm64 27 780 526 bytes. Its dist/setup.sh is
+      // amd64 29 080 299 bytes, arm64 27 784 498 bytes. Its dist/setup.sh is
       // published as /setup.sh (the page's one-command install) and fetches
       // <file> plus <file>.sha256 from the release — keep both published.
-      linuxAmd64:   { url: 'https://github.com/heldaio/pixel-iptv-legal/releases/download/server-1.1/pixel-server-1.1-linux-amd64.tar.gz', size: '28 MB',
-                      sha256: '5fc0f6e308f7efc2aba989514f4c77122e16d2ab5babf294c7f82cadd6585333', file: 'pixel-server-1.1-linux-amd64.tar.gz' },
-      linuxArm64:   { url: 'https://github.com/heldaio/pixel-iptv-legal/releases/download/server-1.1/pixel-server-1.1-linux-arm64.tar.gz', size: '27 MB',
-                      sha256: '6472bfed405ec6b0c4dcd7ae87c1c8816ae967589a9111d1b304764cb91d1dbe', file: 'pixel-server-1.1-linux-arm64.tar.gz' }
+      linuxAmd64:   { url: 'https://github.com/heldaio/pixel-iptv-legal/releases/download/server-1.2/pixel-server-1.2-linux-amd64.tar.gz', size: '28 MB',
+                      sha256: '5c3109f3faf7507e86814aa73699e3ef9e89822f2e68653fc579f41b7c8b4940', file: 'pixel-server-1.2-linux-amd64.tar.gz' },
+      linuxArm64:   { url: 'https://github.com/heldaio/pixel-iptv-legal/releases/download/server-1.2/pixel-server-1.2-linux-arm64.tar.gz', size: '27 MB',
+                      sha256: 'befdd006fe671705759bdde69f702fe25b02456612a7ce88e1a5b2b956258730', file: 'pixel-server-1.2-linux-arm64.tar.gz' }
     }
   }
 };

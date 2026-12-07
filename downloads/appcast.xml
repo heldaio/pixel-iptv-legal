@@ -3,14 +3,14 @@
     <channel>
         <title>Pixel Server</title>
         <item>
-            <title>1.1</title>
-            <pubDate>Sat, 14 Nov 2026 15:56:32 +0000</pubDate>
+            <title>1.2</title>
+            <pubDate>Mon, 07 Dec 2026 21:08:16 +0000</pubDate>
             <link>https://www.pixeliptv.pt/server.html</link>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/heldaio/pixel-iptv-legal/releases/download/server-1.1/PixelServer-1.1.dmg" length="5861087" type="application/octet-stream" sparkle:edSignature="HTzX4VLe4citKk9s1tbiBbf6t1/FZ5GhvSH5YcKwea4We0OhokXtZab3c/YgyXrJ8oawIv5wP36WNmZabs4CDA=="/>
+            <enclosure url="https://github.com/heldaio/pixel-iptv-legal/releases/download/server-1.2/PixelServer-1.2.dmg" length="5895851" type="application/octet-stream" sparkle:edSignature="VdHhQl3zBFADCd31N9tGdB6g+NyJe53MnylqKyrjvRzcgpx75SQAFiA61Kh/F4B7Q48eR/cxQefEdkRgJTKdBg=="/>
         </item>
     </channel>
 </rss>
